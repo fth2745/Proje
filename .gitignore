@@ -1,0 +1,16 @@
+# Terraform dosyaları
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Güvenlik ve Şifreler
+*.csv
+*.pem
+*.key
+*.json
+
+# İşletim sistemi kalıntıları
+.DS_Store
+Thumbs.db
