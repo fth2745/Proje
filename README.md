@@ -1,8 +1,4 @@
-# Global-Scale Retail Cloud: Multi-Cloud Infrastructure as Code (IaC)
 
-Bu proje, uluslararası bir perakende şirketinin altyapısını yüksek erişilebilirlik (HA) ve maliyet optimizasyonu prensiplerine uygun olarak **AWS** ve **Azure** platformlarına dağıtmak amacıyla tasarlanmıştır. Tüm süreç, "Infrastructure as Code" (IaC) felsefesiyle **Terraform** ve **Azure Bicep** kullanılarak kodlanmıştır.
-
----
 
 ## 🏗️ Mimari Tasarım ve Kaynak Seçimleri
 
